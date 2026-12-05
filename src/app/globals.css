@@ -1,26 +1,136 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-ivory: #F6F5EF;
+  --text-graphite: #0B0E26;
+  --accent-cobalt: #465CE8;
+  --accent-periwinkle: #929AE8;
+  --accent-lime: #B8C96A;
+  --surface-lavender: #E8EAFB;
+  --surface-blue-soft: #E7EBF9;
+  --surface-lime: #F0F2DC;
+  --border-stone: #E5E5DE;
+  --text-slate: #777D88;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ivory: #F6F5EF;
+  --color-graphite: #181B22;
+  --color-cobalt: #465CE8;
+  --color-periwinkle: #929AE8;
+  --color-lime: #B8C96A;
+  --color-lavender: #DFE3FC;
+  --color-soft-lavender: #E8EAFB;
+  --color-soft-blue: #E7EBF9;
+  --color-soft-lime: #F0F2DC;
+  --color-stone: #E5E5DE;
+  --color-slate: #777D88;
+
+  --font-display: var(--font-manrope), sans-serif;
+  --font-sans: var(--font-inter), sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+  --animate-border-beam: border-beam var(--border-beam-duration, 5s) linear var(--border-beam-delay, 0s) infinite;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-ivory);
+  color: var(--text-graphite);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-ivory);
+  color: var(--text-graphite);
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-manrope), -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-mono-label {
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Signature Gradients */
+.bg-gradient-intelligence {
+  background: linear-gradient(110deg, #465CE8 0%, #7180E7 30%, #929AE8 52%, #B8C96A 100%);
+}
+
+.bg-gradient-soft-blue {
+  background: linear-gradient(135deg, #DFE3FC 0%, #B9C3F1 45%, #929AE8 100%);
+}
+
+.bg-gradient-lime-mist {
+  background: linear-gradient(135deg, #F0F2DC 0%, #D9E6AC 55%, #B8C96A 100%);
+}
+
+.bg-gradient-dark-intelligence {
+  background: linear-gradient(135deg, #181B22 0%, #202C4B 55%, #465CE8 100%);
+}
+
+/* Subtle Hero Atmosphere */
+.hero-atmosphere {
+  background:
+    radial-gradient(ellipse at 78% 18%, rgba(146, 154, 232, 0.12), transparent 44%),
+    radial-gradient(ellipse at 92% 36%, rgba(184, 201, 106, 0.09), transparent 32%),
+    #F6F5EF;
+}
+
+/* Editorial Card Shadow */
+.shadow-editorial {
+  box-shadow: 0 8px 30px rgba(24, 27, 34, 0.045);
+}
+
+.shadow-tile {
+  box-shadow: 0 6px 20px rgba(24, 27, 34, 0.055);
+}
+
+/* Fine monochromatic SVG film grain overlay */
+.film-grain-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  mix-blend-mode: soft-light;
+  opacity: 0.065;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee-slow {
+    animation: none;
+  }
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee-slow {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 42s linear infinite;
+  will-change: transform;
+}
+
+@property --border-beam-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes border-beam {
+  to {
+    --border-beam-angle: 360deg;
+  }
 }
