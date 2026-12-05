@@ -14,6 +14,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { EditorialReveal } from "@/components/ui/editorial-reveal";
 import { BorderBeam } from "@/components/ui/border-beam";
+import { StackingCards } from "@/components/ui/stacking-cards";
 
 const capabilityModules = [
   {
@@ -213,19 +214,21 @@ export default function WhatWeDoPage() {
           </div>
         </section>
 
-        {/* Deep-Dive Alternating Capability Modules */}
+        {/* Deep-Dive Stacking Capability Modules */}
         <section className="py-14 md:py-20">
-          <div className="mx-auto max-w-[1320px] px-5 md:px-8 lg:px-14 flex flex-col gap-10">
-            {capabilityModules.map((mod, idx) => {
-              const Icon = mod.icon;
-              return (
-                <EditorialReveal key={mod.id} delay={idx * 0.06}>
-                <div
-                  id={mod.id}
-                  style={{ backgroundColor: mod.bg }}
-                  className="scroll-mt-24 relative overflow-hidden rounded-[24px] border border-[#E5E5DE] p-6 md:p-10 shadow-editorial"
-                >
-                  <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
+          <div className="mx-auto max-w-[1320px] px-5 md:px-8 lg:px-14">
+            <StackingCards>
+              {capabilityModules.map((mod) => {
+                const Icon = mod.icon;
+                return (
+                  <div
+                    key={mod.id}
+                    id={mod.id}
+                    style={{ backgroundColor: mod.bg }}
+                    className="scroll-mt-24 relative overflow-hidden rounded-[24px] border border-[#E5E5DE] p-6 md:p-10 shadow-editorial"
+                  >
+                    <div className="film-grain-overlay absolute inset-0" aria-hidden="true" />
+                    <div className="relative z-10 grid grid-cols-1 gap-8 lg:grid-cols-12">
                     <div className="lg:col-span-5 flex flex-col justify-between">
                       <div>
                         <div className="flex items-center gap-3">
@@ -281,9 +284,9 @@ export default function WhatWeDoPage() {
                     </div>
                   </div>
                 </div>
-                </EditorialReveal>
-              );
-            })}
+                );
+              })}
+            </StackingCards>
           </div>
         </section>
 
