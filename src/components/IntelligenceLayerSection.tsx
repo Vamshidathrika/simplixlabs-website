@@ -179,7 +179,7 @@ export function IntelligenceLayerSection() {
               </span>
             </div>
 
-            <div className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-3">
+            <div className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:grid-cols-2 lg:grid-cols-3">
               {currentSystems.map((sys) => {
                 const Icon = sys.icon;
                 return (
