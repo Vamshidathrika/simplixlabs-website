@@ -27,6 +27,11 @@ export const metadata: Metadata = {
   title: "SimplixLabs — Your existing systems. Working smarter. Together.",
   description:
     "SimplixLabs connects your existing software, automates business operations and engineers intelligent systems that turn disconnected tools into measurable business value.",
+  icons: {
+    icon: "/images/logo-mark.png",
+    shortcut: "/images/logo-mark.png",
+    apple: "/images/logo-mark.png",
+  },
 };
 
 export default function RootLayout({
