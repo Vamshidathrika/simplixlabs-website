@@ -22,7 +22,7 @@ export default function Home() {
         <RoiBannerSection />
         <SolutionsSection />
         <FaqSection />
-        <EngineeringTrustStrip compact />
+        <EngineeringTrustStrip compact showSectorProof />
         <FeaturedCtaSection />
       </main>
       <Footer />

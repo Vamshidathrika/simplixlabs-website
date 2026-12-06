@@ -39,9 +39,31 @@ const standards = [
 
 interface EngineeringTrustStripProps {
   compact?: boolean;
+  showSectorProof?: boolean;
 }
 
-export function EngineeringTrustStrip({ compact = false }: EngineeringTrustStripProps) {
+const sectorProof = [
+  {
+    sector: "Multi-Location Real Estate",
+    outcome: "48% faster lead response & 16+ hrs/wk saved per team",
+    href: "/work#real-estate-lead-qualification",
+  },
+  {
+    sector: "Distribution & Retail",
+    outcome: "34% lower invoice processing cost & 99.2% validation accuracy",
+    href: "/work#retail-invoice-reconciliation",
+  },
+  {
+    sector: "Coworking & Workspaces",
+    outcome: "38% faster member onboarding & real-time multi-center telemetry",
+    href: "/work#coworking-member-operations",
+  },
+];
+
+export function EngineeringTrustStrip({
+  compact = false,
+  showSectorProof = false,
+}: EngineeringTrustStripProps) {
   return (
     <section
       aria-label="Engineering standards and governance"
@@ -91,6 +113,25 @@ export function EngineeringTrustStrip({ compact = false }: EngineeringTrustStrip
             );
           })}
         </div>
+
+        {showSectorProof && (
+          <div className="mt-6 grid grid-cols-1 gap-3.5 md:grid-cols-3">
+            {sectorProof.map((proof) => (
+              <Link
+                key={proof.sector}
+                href={proof.href}
+                className="group flex flex-col justify-between rounded-[16px] border border-[#E5E5DE] bg-[#F6F5EF]/75 p-4.5 transition-colors hover:border-[#465CE8]/40 hover:bg-white"
+              >
+                <span className="font-mono-label text-[10.5px] font-semibold uppercase tracking-[0.12em] text-[#465CE8]">
+                  {proof.sector}
+                </span>
+                <p className="mt-1.5 text-[13.5px] font-semibold leading-[1.45] text-[#0B0E26] group-hover:text-[#465CE8]">
+                  {proof.outcome}
+                </p>
+              </Link>
+            ))}
+          </div>
+        )}
 
         <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-[14px] border border-[#E5E5DE] bg-white/75 px-5 py-3.5 text-[12.5px] text-[#0B0E26]/80">
           <div className="flex items-center gap-2">

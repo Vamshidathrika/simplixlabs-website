@@ -22,6 +22,16 @@ const faqs = [
     answer:
       "We use deterministic APIs, schema validation, and retry queues for reliable system-of-record updates, while applying domain-tuned AI agents to unstructured tasks like invoice OCR, lead qualification, and exception triage with human-in-the-loop controls.",
   },
+  {
+    question: "How does SimplixLabs handle data security, NDAs, and code ownership?",
+    answer:
+      "Every engagement begins under mutual NDA. We build inside your own cloud or repository using least-privilege OAuth 2.0 scopes, TLS 1.3 encryption, HMAC-SHA256 webhook verification, and immutable audit logs—with 100% client source-code ownership and zero vendor lock-in.",
+  },
+  {
+    question: "How long does a typical integration or AI automation rollout take?",
+    answer:
+      "Most production workflows ship in 2 to 6 weeks in phased milestones: Week 1 covers stack auditing and architecture sign-off, followed by iterative deployment, runbook documentation, and 30-day post-launch hypercare.",
+  },
 ];
 
 const faqSchema = {
