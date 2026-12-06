@@ -209,7 +209,7 @@ export default function SolutionsPage() {
 
                   <Link
                     href="/contact"
-                    className="inline-flex h-10 items-center gap-1.5 rounded-[10px] bg-[#0B0E26] px-4 text-[13px] font-medium text-white hover:bg-[#1B2145]"
+                    className="btn-glass-dark inline-flex h-10 items-center gap-1.5 rounded-[11px] px-4 text-[13px] font-medium text-white"
                   >
                     <span>Scope this solution</span>
                     <ArrowUpRight className="h-3.5 w-3.5" />

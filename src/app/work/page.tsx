@@ -115,10 +115,10 @@ export default function WorkPage() {
                   key={cat}
                   type="button"
                   onClick={() => setFilter(cat)}
-                  className={`rounded-full px-4 py-2 text-[13px] font-medium transition-colors ${
+                  className={`rounded-full px-4 py-2 text-[13px] font-medium ${
                     filter === cat
-                      ? "bg-[#0B0E26] text-white"
-                      : "border border-[#E5E5DE] bg-white text-[#0B0E26] hover:border-[#465CE8]"
+                      ? "btn-glass-dark text-white"
+                      : "btn-glass-light text-[#0B0E26]"
                   }`}
                 >
                   {cat}

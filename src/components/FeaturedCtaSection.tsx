@@ -80,7 +80,7 @@ export function FeaturedCtaSection() {
               <div className="shrink-0">
                 <Link
                   href="/contact"
-                  className="group inline-flex min-h-[46px] w-full sm:w-auto items-center justify-center gap-2 rounded-[10px] bg-[#0B0E26] px-6 text-[14.5px] font-medium text-white transition-all duration-200 hover:bg-[#1B2145] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#465CE8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F6F5EF]"
+                  className="btn-glass-dark group inline-flex min-h-[46px] w-full sm:w-auto items-center justify-center gap-2 rounded-[11px] px-6 text-[14.5px] font-medium text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#465CE8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F6F5EF]"
                 >
                   <span>Talk to Us</span>
                   <ArrowUpRight

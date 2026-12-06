@@ -114,7 +114,7 @@ export default function ContactPage() {
                   <button
                     type="button"
                     onClick={() => setSubmitted(false)}
-                    className="mt-6 rounded-[10px] border border-[#E5E5DE] px-4 py-2 text-[13.5px] font-medium text-[#0B0E26] hover:bg-[#F6F5EF]"
+                    className="btn-glass-light mt-6 rounded-[11px] px-4 py-2 text-[13.5px] font-medium text-[#0B0E26]"
                   >
                     Submit another enquiry
                   </button>
@@ -221,7 +221,7 @@ export default function ContactPage() {
 
                   <button
                     type="submit"
-                    className="group inline-flex h-12 w-full sm:w-auto items-center justify-center gap-2 rounded-[10px] bg-[#0B0E26] px-6 text-[14.5px] font-medium text-white transition-colors hover:bg-[#1B2145]"
+                    className="btn-glass-dark group inline-flex h-12 w-full sm:w-auto items-center justify-center gap-2 rounded-[11px] px-6 text-[14.5px] font-medium text-white"
                   >
                     <span>Request Discovery Session</span>
                     <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

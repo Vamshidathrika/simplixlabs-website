@@ -402,7 +402,7 @@ export function SimplixCollapsingCards({
                   <div className="mt-4">
                     <Link
                       href={item.href}
-                      className="inline-flex items-center gap-1.5 rounded-full bg-white/85 px-3.5 py-2 text-[13px] font-semibold text-[#181B22] shadow-xs transition-colors duration-200 hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#465CE8]"
+                      className="btn-glass-light inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-[13px] font-semibold text-[#181B22] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#465CE8]"
                     >
                       <span>{item.ctaLabel ?? "Explore capability"}</span>
                       <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={2} />
@@ -474,7 +474,7 @@ export function SimplixCollapsingCards({
                   <Link
                     href={item.href}
                     tabIndex={isActive ? 0 : -1}
-                    className="group/cta inline-flex items-center gap-2 rounded-full bg-white/85 px-4 py-2 text-[13.5px] font-semibold text-[#181B22] shadow-xs transition-all duration-200 hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#465CE8]"
+                    className="btn-glass-light group/cta inline-flex items-center gap-2 rounded-full px-4 py-2 text-[13.5px] font-semibold text-[#181B22] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#465CE8]"
                   >
                     <span>{item.ctaLabel ?? "Explore capability"}</span>
                     <ArrowUpRight

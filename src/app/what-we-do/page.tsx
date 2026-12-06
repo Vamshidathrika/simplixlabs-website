@@ -156,14 +156,14 @@ export default function WhatWeDoPage() {
                 <div className="mt-7 flex flex-wrap gap-3">
                   <Link
                     href="/contact"
-                    className="group inline-flex h-[46px] items-center gap-2 rounded-[10px] bg-[#0B0E26] px-5.5 text-[14px] font-medium text-white transition-colors hover:bg-[#1B2145]"
+                    className="btn-glass-dark group inline-flex h-[46px] items-center gap-2 rounded-[11px] px-5.5 text-[14px] font-medium text-white"
                   >
                     <span>Book a Discovery Call</span>
                     <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </Link>
                   <Link
                     href="/solutions"
-                    className="inline-flex h-[46px] items-center rounded-[10px] border border-[#0B0E26]/20 bg-white/70 px-5.5 text-[14px] font-medium text-[#0B0E26] hover:bg-white"
+                    className="btn-glass-light inline-flex h-[46px] items-center rounded-[11px] px-5.5 text-[14px] font-medium text-[#0B0E26]"
                   >
                     Explore Solutions
                   </Link>

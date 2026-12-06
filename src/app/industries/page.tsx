@@ -112,7 +112,7 @@ export default function IndustriesPage() {
                   <a
                     key={ind.id}
                     href={`#${ind.id}`}
-                    className="rounded-full border border-[#E5E5DE] bg-white px-3.5 py-1.5 text-[12.5px] font-medium text-[#0B0E26] transition-colors hover:border-[#465CE8] hover:text-[#465CE8]"
+                    className="btn-glass-light rounded-full px-3.5 py-1.5 text-[12.5px] font-medium text-[#0B0E26] hover:text-[#465CE8]"
                   >
                     {ind.name}
                   </a>
@@ -228,7 +228,7 @@ export default function IndustriesPage() {
               </div>
               <Link
                 href="/contact"
-                className="relative z-10 inline-flex h-11 shrink-0 items-center gap-2 rounded-[10px] bg-white px-5 text-[14px] font-semibold text-[#0B0E26] transition-colors hover:bg-[#E8EAFB]"
+                className="btn-glass-light relative z-10 inline-flex h-11 shrink-0 items-center gap-2 rounded-[11px] px-5 text-[14px] font-semibold text-[#0B0E26]"
               >
                 <span>Talk to our engineers</span>
                 <ArrowUpRight className="h-4 w-4" />

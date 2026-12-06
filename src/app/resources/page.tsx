@@ -122,7 +122,7 @@ export default function ResourcesPage() {
                 <div className="lg:col-span-4 lg:flex lg:justify-end">
                   <Link
                     href="/contact"
-                    className="inline-flex h-12 items-center gap-2 rounded-[10px] bg-white px-5.5 text-[14px] font-semibold text-[#0B0E26] transition-colors hover:bg-[#E8EAFB]"
+                    className="btn-glass-light inline-flex h-12 items-center gap-2 rounded-[11px] px-5.5 text-[14px] font-semibold text-[#0B0E26]"
                   >
                     <span>Request Playbook</span>
                     <ArrowUpRight className="h-4 w-4" />
@@ -138,10 +138,10 @@ export default function ResourcesPage() {
                   key={type}
                   type="button"
                   onClick={() => setSelected(type)}
-                  className={`rounded-full px-4 py-2 text-[13px] font-medium transition-colors ${
+                  className={`rounded-full px-4 py-2 text-[13px] font-medium ${
                     selected === type
-                      ? "bg-[#0B0E26] text-white"
-                      : "border border-[#E5E5DE] bg-white text-[#0B0E26] hover:border-[#465CE8]"
+                      ? "btn-glass-dark text-white"
+                      : "btn-glass-light text-[#0B0E26]"
                   }`}
                 >
                   {type}

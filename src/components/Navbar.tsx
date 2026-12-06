@@ -265,7 +265,7 @@ export function Navbar() {
           <div className="hidden lg:flex items-center">
             <Link
               href="/contact"
-              className="group inline-flex h-[42px] items-center gap-2 rounded-[10px] bg-[#0B0E26] px-4.5 text-[13.5px] font-medium text-white transition-all duration-200 hover:bg-[#1B2145] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#465CE8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F6F5EF]"
+              className="btn-glass-dark group inline-flex h-[42px] items-center gap-2 rounded-[11px] px-4.5 text-[13.5px] font-medium text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#465CE8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F6F5EF]"
             >
               <span>Talk to us</span>
               <ArrowUpRight
@@ -342,7 +342,7 @@ export function Navbar() {
             <Link
               href="/contact"
               onClick={() => setMobileOpen(false)}
-              className="flex h-12 w-full items-center justify-center gap-2 rounded-[10px] bg-[#0B0E26] text-[15px] font-medium text-white"
+              className="btn-glass-dark flex h-12 w-full items-center justify-center gap-2 rounded-[11px] text-[15px] font-medium text-white"
             >
               <span>Talk to us</span>
               <ArrowUpRight className="h-4 w-4" strokeWidth={2} />

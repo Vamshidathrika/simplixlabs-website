@@ -95,7 +95,7 @@ export default function AboutPage() {
                 <div className="mt-7">
                   <Link
                     href="/contact"
-                    className="inline-flex h-11 items-center gap-2 rounded-[10px] bg-[#0B0E26] px-5 text-[14px] font-medium text-white hover:bg-[#1B2145]"
+                    className="btn-glass-dark inline-flex h-11 items-center gap-2 rounded-[11px] px-5 text-[14px] font-medium text-white"
                   >
                     <span>Work with our team</span>
                     <ArrowUpRight className="h-4 w-4" />
