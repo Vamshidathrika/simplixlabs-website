@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "About SimplixLabs — Systems Engineering & AI Studio",
+  title: "About — Systems Engineering & AI Studio",
   description:
     "Learn how SimplixLabs bridges the gap between enterprise software and daily operations with deterministic APIs and domain-tuned AI.",
   alternates: { canonical: "/about" },

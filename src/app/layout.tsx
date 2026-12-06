@@ -28,11 +28,11 @@ const BASE_URL = "https://www.simplixlabs.in";
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "SimplixLabs — Your existing systems. Working smarter. Together.",
+    default: "SimplixLabs — Connect Systems & Automate Operations",
     template: "%s | SimplixLabs",
   },
   description:
-    "SimplixLabs connects your existing software, automates business operations and engineers intelligent systems that turn disconnected tools into measurable business value.",
+    "SimplixLabs connects your existing CRM, ERP, finance, and messaging tools with AI automation to deliver measurable ROI without software replacement.",
   alternates: {
     canonical: "./",
   },

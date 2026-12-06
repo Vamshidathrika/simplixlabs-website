@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "What We Do — Business Transformation, AI Automation & Engineering",
+  title: "What We Do — Transformation, AI & Engineering",
   description:
-    "Explore SimplixLabs' three core disciplines: Business Transformation, AI Automation, and Digital Engineering—designed to connect your existing stack without rip-and-replace disruption.",
+    "Explore SimplixLabs' Business Transformation, AI Automation, and Digital Engineering services—built to connect your existing stack without disruption.",
   alternates: { canonical: "/what-we-do" },
 };
 import {

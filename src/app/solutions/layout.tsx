@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Solutions — Problem-First Operational Architectures",
+  title: "Solutions — AI & Workflow Architectures",
   description:
-    "Inspect SimplixLabs solutions for Intelligent Lead Management, Document Intelligence, Workflow Automation, Operational Intelligence, and System Integration.",
+    "Inspect SimplixLabs solutions for Lead Management, Document Intelligence, Workflow Automation, Operational Intelligence, and System Integration.",
   alternates: { canonical: "/solutions" },
 };
 
