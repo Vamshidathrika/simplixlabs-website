@@ -180,6 +180,9 @@ export default function ResourcesPage() {
                     <p className="mt-2.5 text-[14px] leading-[1.58] text-[#0B0E26]/75">
                       {res.summary}
                     </p>
+                    <p className="mt-3 font-mono-label text-[10.5px] text-[#777D88]">
+                      By SimplixLabs Engineering · Updated Dec 2026
+                    </p>
                   </div>
 
                   <div className="mt-6 pt-4 border-t border-[#0B0E26]/10">

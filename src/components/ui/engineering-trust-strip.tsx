@@ -1,37 +1,37 @@
 import React from "react";
 import Link from "next/link";
-import { ShieldCheck, RefreshCw, UserCheck, Clock, ArrowUpRight } from "lucide-react";
+import { ShieldCheck, RefreshCw, UserCheck, Clock, ArrowUpRight, Lock } from "lucide-react";
 
 const standards = [
   {
     icon: RefreshCw,
-    title: "Idempotent & Resilient",
+    title: "Idempotent & Resilient APIs",
     detail:
-      "Schema-validated APIs, webhook signature verification, and dead-letter retry queues prevent silent sync failures.",
+      "Typed TypeScript/Python services with HMAC-SHA256 webhook verification, exponential backoff, and dead-letter retry queues.",
     bg: "#E8EAFB",
     accent: "#465CE8",
   },
   {
     icon: ShieldCheck,
-    title: "Security & Audit Trails",
+    title: "SOC 2-Aligned Security & Audit",
     detail:
-      "Least-privilege API credentials, TLS encryption in transit, role-based access, and immutable action logs.",
+      "Least-privilege OAuth 2.0 scopes, TLS 1.3 encryption in transit, role-based access controls, and immutable execution logs.",
     bg: "#F0F2DC",
     accent: "#5B6E1C",
   },
   {
     icon: UserCheck,
-    title: "Human-in-the-Loop AI",
+    title: "Deterministic + AI Guardrails",
     detail:
-      "Confidence-threshold routing ensures low-certainty documents or edge cases go straight to your team for approval.",
+      "Schema-validated LLM extraction paired with confidence-threshold routing so edge cases go straight to your team for review.",
     bg: "#E7EBF9",
     accent: "#465CE8",
   },
   {
     icon: Clock,
-    title: "2–6 Week Phased Delivery",
+    title: "2–6 Week Delivery & Full IP",
     detail:
-      "Direct architect-led implementation with zero rip-and-replace downtime, documented runbooks, and handover.",
+      "Architect-led delivery in your own cloud or repo with 100% client IP ownership, documented runbooks, and 30-day hypercare.",
     bg: "#F0F2DC",
     accent: "#5B6E1C",
   },
@@ -54,7 +54,7 @@ export function EngineeringTrustStrip({ compact = false }: EngineeringTrustStrip
               ENGINEERING &amp; GOVERNANCE STANDARDS
             </p>
             <h2 className="mt-2.5 font-display text-[clamp(24px,2.8vw,34px)] font-extrabold leading-[1.1] tracking-[-0.025em] text-[#0B0E26]">
-              Built for production reliability, auditability, and control.
+              Production reliability, security governance, and full code ownership.
             </h2>
           </div>
 
@@ -62,7 +62,7 @@ export function EngineeringTrustStrip({ compact = false }: EngineeringTrustStrip
             href="/contact"
             className="inline-flex shrink-0 items-center gap-1.5 text-[13.5px] font-semibold text-[#465CE8] hover:underline"
           >
-            <span>Review our architecture standards</span>
+            <span>Discuss security &amp; architecture</span>
             <ArrowUpRight className="h-4 w-4" />
           </Link>
         </div>
@@ -90,6 +90,20 @@ export function EngineeringTrustStrip({ compact = false }: EngineeringTrustStrip
               </div>
             );
           })}
+        </div>
+
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-[14px] border border-[#E5E5DE] bg-white/75 px-5 py-3.5 text-[12.5px] text-[#0B0E26]/80">
+          <div className="flex items-center gap-2">
+            <Lock className="h-3.5 w-3.5 text-[#465CE8]" />
+            <span>
+              <strong>Zero vendor lock-in:</strong> deployed directly into your
+              AWS, GCP, Azure, or Vercel infrastructure with NDA protection from
+              day one.
+            </span>
+          </div>
+          <span className="font-mono-label text-[11px] text-[#777D88]">
+            DIRECT ARCHITECT ACCESS · HELLO@SIMPLIXLABS.COM
+          </span>
         </div>
       </div>
     </section>
