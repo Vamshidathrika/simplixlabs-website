@@ -179,7 +179,7 @@ export function Navbar() {
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, []);
+  }, [setMobileOpen, setOpenDropdown]);
 
   return (
     <>
