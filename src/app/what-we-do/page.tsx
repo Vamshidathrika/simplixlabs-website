@@ -43,6 +43,7 @@ import { EditorialReveal } from "@/components/ui/editorial-reveal";
 import { BorderBeam } from "@/components/ui/border-beam";
 import { StackingCards } from "@/components/ui/stacking-cards";
 import { BreadcrumbJsonLd } from "@/components/ui/breadcrumb-jsonld";
+import { EngineeringTrustStrip } from "@/components/ui/engineering-trust-strip";
 
 const capabilityModules = [
   {
@@ -349,6 +350,8 @@ export default function WhatWeDoPage() {
             </div>
           </div>
         </section>
+
+        <EngineeringTrustStrip compact />
       </main>
 
       <Footer />

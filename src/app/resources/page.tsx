@@ -7,6 +7,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { EditorialReveal } from "@/components/ui/editorial-reveal";
 import { BorderBeam } from "@/components/ui/border-beam";
+import { EngineeringTrustStrip } from "@/components/ui/engineering-trust-strip";
 
 const resourceTypes = ["All", "Articles", "Guides", "Templates", "Webinars"] as const;
 
@@ -196,6 +197,8 @@ export default function ResourcesPage() {
             })}
           </div>
         </section>
+
+        <EngineeringTrustStrip compact />
       </main>
 
       <Footer />

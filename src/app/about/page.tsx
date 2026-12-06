@@ -33,6 +33,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { EditorialReveal } from "@/components/ui/editorial-reveal";
 import { BreadcrumbJsonLd } from "@/components/ui/breadcrumb-jsonld";
+import { EngineeringTrustStrip } from "@/components/ui/engineering-trust-strip";
 
 const values = [
   {
@@ -174,6 +175,8 @@ export default function AboutPage() {
             </div>
           </div>
         </section>
+
+        <EngineeringTrustStrip />
       </main>
 
       <Footer />

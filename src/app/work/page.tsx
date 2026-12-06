@@ -6,6 +6,7 @@ import { ArrowUpRight, CheckCircle2, Building2, TrendingUp } from "lucide-react"
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { EditorialReveal } from "@/components/ui/editorial-reveal";
+import { EngineeringTrustStrip } from "@/components/ui/engineering-trust-strip";
 
 const categories = [
   "All",
@@ -261,6 +262,8 @@ export default function WorkPage() {
             ))}
           </div>
         </section>
+
+        <EngineeringTrustStrip compact />
       </main>
 
       <Footer />

@@ -41,6 +41,7 @@ import { Footer } from "@/components/Footer";
 import { EditorialReveal } from "@/components/ui/editorial-reveal";
 import { BorderBeam } from "@/components/ui/border-beam";
 import { BreadcrumbJsonLd } from "@/components/ui/breadcrumb-jsonld";
+import { EngineeringTrustStrip } from "@/components/ui/engineering-trust-strip";
 
 const industries = [
   {
@@ -265,6 +266,8 @@ export default function IndustriesPage() {
             </BorderBeam>
           </EditorialReveal>
         </section>
+
+        <EngineeringTrustStrip compact />
       </main>
 
       <Footer />

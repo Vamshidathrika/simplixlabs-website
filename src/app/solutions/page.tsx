@@ -15,6 +15,7 @@ import {
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { EditorialReveal } from "@/components/ui/editorial-reveal";
+import { EngineeringTrustStrip } from "@/components/ui/engineering-trust-strip";
 
 interface SolutionItem {
   id: string;
@@ -311,6 +312,8 @@ export default function SolutionsPage() {
             </div>
           </div>
         </section>
+
+        <EngineeringTrustStrip compact />
       </main>
 
       <Footer />

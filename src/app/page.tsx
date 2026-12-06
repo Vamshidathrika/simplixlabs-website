@@ -6,6 +6,7 @@ import { CapabilitiesSection } from "@/components/CapabilitiesSection";
 import { RoiBannerSection } from "@/components/RoiBannerSection";
 import { SolutionsSection } from "@/components/SolutionsSection";
 import { FaqSection } from "@/components/FaqSection";
+import { EngineeringTrustStrip } from "@/components/ui/engineering-trust-strip";
 import { FeaturedCtaSection } from "@/components/FeaturedCtaSection";
 import { Footer } from "@/components/Footer";
 
@@ -21,6 +22,7 @@ export default function Home() {
         <RoiBannerSection />
         <SolutionsSection />
         <FaqSection />
+        <EngineeringTrustStrip compact />
         <FeaturedCtaSection />
       </main>
       <Footer />
