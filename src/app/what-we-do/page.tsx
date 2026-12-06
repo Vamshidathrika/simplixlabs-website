@@ -7,6 +7,17 @@ export const metadata: Metadata = {
   description:
     "Explore SimplixLabs' Business Transformation, AI Automation, and Digital Engineering services—built to connect your existing stack without disruption.",
   alternates: { canonical: "/what-we-do" },
+  openGraph: {
+    url: "/what-we-do",
+    title: "What We Do — Transformation, AI & Engineering | SimplixLabs",
+    description:
+      "Explore SimplixLabs' Business Transformation, AI Automation, and Digital Engineering services—built to connect your existing stack without disruption.",
+  },
+  twitter: {
+    title: "What We Do — Transformation, AI & Engineering | SimplixLabs",
+    description:
+      "Explore SimplixLabs' Business Transformation, AI Automation, and Digital Engineering services.",
+  },
 };
 import {
   ArrowUpRight,
@@ -23,6 +34,7 @@ import { Footer } from "@/components/Footer";
 import { EditorialReveal } from "@/components/ui/editorial-reveal";
 import { BorderBeam } from "@/components/ui/border-beam";
 import { StackingCards } from "@/components/ui/stacking-cards";
+import { BreadcrumbJsonLd } from "@/components/ui/breadcrumb-jsonld";
 
 const capabilityModules = [
   {
@@ -140,6 +152,7 @@ const lifecycle = [
 export default function WhatWeDoPage() {
   return (
     <div className="min-h-screen flex flex-col bg-[#F6F5EF] text-[#0B0E26]">
+      <BreadcrumbJsonLd name="What We Do" path="/what-we-do" />
       <Navbar />
 
       <main className="flex-1">

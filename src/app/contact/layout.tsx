@@ -1,10 +1,22 @@
 import type { Metadata } from "next";
+import { BreadcrumbJsonLd } from "@/components/ui/breadcrumb-jsonld";
 
 export const metadata: Metadata = {
   title: "Contact — Book a Technical Discovery Session",
   description:
     "Share your existing software stack and operational bottlenecks with SimplixLabs for a practical architecture perspective within one business day.",
   alternates: { canonical: "/contact" },
+  openGraph: {
+    url: "/contact",
+    title: "Contact — Book a Technical Discovery Session | SimplixLabs",
+    description:
+      "Share your existing software stack and operational bottlenecks with SimplixLabs for a practical architecture perspective within one business day.",
+  },
+  twitter: {
+    title: "Contact — Book a Technical Discovery Session | SimplixLabs",
+    description:
+      "Share your existing stack and operational bottlenecks for a practical architecture perspective within one business day.",
+  },
 };
 
 export default function ContactLayout({
@@ -12,5 +24,10 @@ export default function ContactLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return children;
+  return (
+    <>
+      <BreadcrumbJsonLd name="Contact" path="/contact" />
+      {children}
+    </>
+  );
 }

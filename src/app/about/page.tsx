@@ -7,12 +7,24 @@ export const metadata: Metadata = {
   description:
     "Learn how SimplixLabs bridges the gap between enterprise software and daily operations with deterministic APIs and domain-tuned AI.",
   alternates: { canonical: "/about" },
+  openGraph: {
+    url: "/about",
+    title: "About — Systems Engineering & AI Studio | SimplixLabs",
+    description:
+      "Learn how SimplixLabs bridges the gap between enterprise software and daily operations with deterministic APIs and domain-tuned AI.",
+  },
+  twitter: {
+    title: "About — Systems Engineering & AI Studio | SimplixLabs",
+    description:
+      "Bridging enterprise software and daily operations with deterministic APIs and domain-tuned AI.",
+  },
 };
 import Link from "next/link";
 import { ArrowUpRight, Compass, Cpu, Layers, Shield } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { EditorialReveal } from "@/components/ui/editorial-reveal";
+import { BreadcrumbJsonLd } from "@/components/ui/breadcrumb-jsonld";
 
 const values = [
   {
@@ -44,6 +56,7 @@ const values = [
 export default function AboutPage() {
   return (
     <div className="min-h-screen flex flex-col bg-[#F6F5EF] text-[#0B0E26]">
+      <BreadcrumbJsonLd name="About" path="/about" />
       <Navbar />
 
       <main className="flex-1">

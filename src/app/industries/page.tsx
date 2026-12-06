@@ -7,6 +7,17 @@ export const metadata: Metadata = {
   description:
     "See how SimplixLabs adapts AI automation and system integration for Real Estate, Coworking, Retail, Finance & Administration, and Professional Services.",
   alternates: { canonical: "/industries" },
+  openGraph: {
+    url: "/industries",
+    title: "Industries — Operational Blueprints by Sector | SimplixLabs",
+    description:
+      "See how SimplixLabs adapts AI automation and system integration for Real Estate, Coworking, Retail, Finance & Administration, and Professional Services.",
+  },
+  twitter: {
+    title: "Industries — Operational Blueprints by Sector | SimplixLabs",
+    description:
+      "Operational blueprints tailored to Real Estate, Coworking, Retail, Finance, and Professional Services.",
+  },
 };
 import {
   Building2,
@@ -21,6 +32,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { EditorialReveal } from "@/components/ui/editorial-reveal";
 import { BorderBeam } from "@/components/ui/border-beam";
+import { BreadcrumbJsonLd } from "@/components/ui/breadcrumb-jsonld";
 
 const industries = [
   {
@@ -93,6 +105,7 @@ const industries = [
 export default function IndustriesPage() {
   return (
     <div className="min-h-screen flex flex-col bg-[#F6F5EF] text-[#0B0E26]">
+      <BreadcrumbJsonLd name="Industries" path="/industries" />
       <Navbar />
 
       <main className="flex-1">
