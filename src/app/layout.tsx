@@ -23,7 +23,7 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
-const BASE_URL = "https://simplixlabs-website.vercel.app";
+const BASE_URL = "https://www.simplixlabs.in";
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),

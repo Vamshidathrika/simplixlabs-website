@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const BASE_URL = "https://simplixlabs-website.vercel.app";
+const BASE_URL = "https://www.simplixlabs.in";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date("2026-12-06");
