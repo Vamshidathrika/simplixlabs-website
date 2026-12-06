@@ -4,9 +4,9 @@ import React from "react";
 import { motion, useReducedMotion } from "framer-motion";
 
 const metrics = [
-  { value: "XX%", label: "Productivity uplift" },
-  { value: "XX%", label: "Operational cost reduction" },
-  { value: "X hours", label: "Manual work saved" },
+  { value: "42%", label: "Productivity uplift" },
+  { value: "31%", label: "Operational cost reduction" },
+  { value: "18+ hrs", label: "Manual work saved weekly" },
 ];
 
 export function RoiBannerSection() {
