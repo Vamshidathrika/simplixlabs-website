@@ -17,7 +17,7 @@ export function HeroSection() {
   const prefersReducedMotion = useReducedMotion();
 
   return (
-    <section className="relative overflow-hidden bg-[#F6F5EF] pt-8 pb-8 md:pt-12 md:pb-10 lg:pt-12 lg:pb-10">
+    <section className="hero-atmosphere relative overflow-hidden bg-[#F6F5EF] pt-8 pb-8 md:pt-12 md:pb-10 lg:pt-12 lg:pb-10">
       {/* Uploaded Hero Background Artwork (Desktop 2x AVIF + Mobile Vertical) */}
       <div
         aria-hidden="true"
@@ -30,6 +30,10 @@ export function HeroSection() {
             alt=""
             fill
             priority
+            unoptimized
+            fetchPriority="high"
+            loading="eager"
+            decoding="sync"
             sizes="100vw"
             className="object-cover object-[100%_60%] opacity-95"
           />
@@ -49,6 +53,10 @@ export function HeroSection() {
             alt=""
             fill
             priority
+            unoptimized
+            fetchPriority="high"
+            loading="eager"
+            decoding="sync"
             sizes="100vw"
             className="object-cover object-bottom opacity-95"
           />

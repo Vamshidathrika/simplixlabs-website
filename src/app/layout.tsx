@@ -44,6 +44,24 @@ export default function RootLayout({
       lang="en"
       className={`${manrope.variable} ${inter.variable} ${geistMono.variable} h-full antialiased`}
     >
+      <head>
+        <link
+          rel="preload"
+          as="image"
+          href="/images/hero-bg-2x.avif"
+          type="image/avif"
+          media="(min-width: 768px)"
+          fetchPriority="high"
+        />
+        <link
+          rel="preload"
+          as="image"
+          href="/images/hero-bg-mobile.jpg"
+          type="image/jpeg"
+          media="(max-width: 767px)"
+          fetchPriority="high"
+        />
+      </head>
       <body className="min-h-full flex flex-col bg-[#F6F5EF] text-[#181B22] selection:bg-[#465CE8]/15 selection:text-[#181B22]">
         {children}
       </body>
