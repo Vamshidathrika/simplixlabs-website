@@ -27,6 +27,8 @@ const faqs = [
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": "https://www.simplixlabs.in/#faq",
+  inLanguage: "en",
   mainEntity: faqs.map((item) => ({
     "@type": "Question",
     name: item.question,

@@ -103,6 +103,9 @@ const organizationSchema = {
       "@id": `${BASE_URL}/#website`,
       url: BASE_URL,
       name: "SimplixLabs",
+      inLanguage: "en",
+      description:
+        "SimplixLabs connects your existing software, automates business operations and engineers intelligent systems that turn disconnected tools into measurable business value.",
       publisher: { "@id": `${BASE_URL}/#organization` },
     },
     {
