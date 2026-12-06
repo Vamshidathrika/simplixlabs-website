@@ -137,7 +137,7 @@ function SlackLogo() {
 }
 
 function SimplixHubMark({ className = "h-12 w-12" }: { className?: string }) {
-  return <SimplixLogoMark className={className} variant="ink" />;
+  return <SimplixLogoMark className={className} variant="gradient" />;
 }
 
 const integrationTiles = [
