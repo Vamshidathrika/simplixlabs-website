@@ -1,5 +1,13 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Industries — Operational Blueprints by Sector",
+  description:
+    "See how SimplixLabs adapts AI automation and system integration for Real Estate, Coworking, Retail, Finance & Administration, and Professional Services.",
+  alternates: { canonical: "/industries" },
+};
 import {
   Building2,
   Briefcase,

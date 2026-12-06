@@ -5,6 +5,7 @@ import { IntelligenceLayerSection } from "@/components/IntelligenceLayerSection"
 import { CapabilitiesSection } from "@/components/CapabilitiesSection";
 import { RoiBannerSection } from "@/components/RoiBannerSection";
 import { SolutionsSection } from "@/components/SolutionsSection";
+import { FaqSection } from "@/components/FaqSection";
 import { FeaturedCtaSection } from "@/components/FeaturedCtaSection";
 import { Footer } from "@/components/Footer";
 
@@ -19,6 +20,7 @@ export default function Home() {
         <CapabilitiesSection />
         <RoiBannerSection />
         <SolutionsSection />
+        <FaqSection />
         <FeaturedCtaSection />
       </main>
       <Footer />

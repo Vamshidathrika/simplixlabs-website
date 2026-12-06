@@ -1,0 +1,26 @@
+# SimplixLabs
+
+> Business Transformation, AI Automation, and Digital Engineering studio that connects existing enterprise software (CRM, ERP, finance, inventory, communication) into a unified, automated operating layer without rip-and-replace migrations.
+
+## Canonical Website
+- Homepage: https://simplixlabs-website.vercel.app/
+- Contact: https://simplixlabs-website.vercel.app/contact
+- Email: hello@simplixlabs.com
+
+## Core Capabilities
+- [Business Transformation](https://simplixlabs-website.vercel.app/what-we-do#transformation): Process redesign, operating model improvements, operational workflow optimization, and digital transformation strategy.
+- [AI Automation](https://simplixlabs-website.vercel.app/what-we-do#ai-automation): Deterministic workflows paired with domain-tuned AI agents, document AI & OCR extraction, and communication automation.
+- [Digital Engineering](https://simplixlabs-website.vercel.app/what-we-do#digital-engineering): Custom APIs, resilient middleware, bi-directional system integrations (SAP, Salesforce, Zoho, Stripe, Microsoft, WhatsApp, Slack), and internal business portals.
+
+## Solutions
+- [Intelligent Lead Management](https://simplixlabs-website.vercel.app/solutions#lead-management)
+- [Document Intelligence](https://simplixlabs-website.vercel.app/solutions#document-intelligence)
+- [Workflow Automation](https://simplixlabs-website.vercel.app/solutions#workflow-automation)
+- [Operational Intelligence](https://simplixlabs-website.vercel.app/solutions#operational-intelligence)
+- [System Integration](https://simplixlabs-website.vercel.app/solutions#system-integration)
+
+## Sectors Served
+- [Industries](https://simplixlabs-website.vercel.app/industries): Real Estate, Coworking, Retail & Distribution, Finance & Administration, Healthcare & Multi-Clinic Operations, Logistics & Supply Chain, Professional Services.
+- [Sector Case Studies](https://simplixlabs-website.vercel.app/work): Anonymized operational outcomes across sectors (e.g., 42% productivity uplift, 31% operational cost reduction, 18+ hours saved weekly).
+- [Resources & Playbooks](https://simplixlabs-website.vercel.app/resources)
+- [About SimplixLabs](https://simplixlabs-website.vercel.app/about)

@@ -1,5 +1,13 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "What We Do — Business Transformation, AI Automation & Engineering",
+  description:
+    "Explore SimplixLabs' three core disciplines: Business Transformation, AI Automation, and Digital Engineering—designed to connect your existing stack without rip-and-replace disruption.",
+  alternates: { canonical: "/what-we-do" },
+};
 import {
   ArrowUpRight,
   Layers,
