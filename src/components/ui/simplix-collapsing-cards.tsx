@@ -243,9 +243,9 @@ function CardArtwork({
         </svg>
       )}
 
-      {/* Subtle monochromatic noise (~5% opacity) */}
+      {/* Subtle monochromatic noise (~8% opacity) */}
       <svg
-        className="pointer-events-none absolute inset-0 h-full w-full opacity-[0.05] mix-blend-multiply"
+        className="pointer-events-none absolute inset-0 h-full w-full opacity-[0.08] mix-blend-multiply"
         aria-hidden="true"
       >
         <filter id={`simplix-grain-${uid}`}>

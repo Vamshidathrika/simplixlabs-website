@@ -51,7 +51,7 @@ export function RoiBannerSection() {
                 />
                 <feColorMatrix type="saturate" values="0" in="noise" result="mono" />
                 <feComponentTransfer in="mono" result="soft">
-                  <feFuncA type="linear" slope="0.06" />
+                  <feFuncA type="linear" slope="0.12" />
                 </feComponentTransfer>
                 <feComposite in="soft" in2="SourceAlpha" operator="in" result="clipped" />
                 <feBlend in="SourceGraphic" in2="clipped" mode="soft-light" />

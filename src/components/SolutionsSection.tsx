@@ -116,6 +116,7 @@ function StackingSolutionCard({
             background: `radial-gradient(circle at center, ${item.cornerColor} 0%, transparent 72%)`,
           }}
         />
+        <div className="film-grain-overlay absolute inset-0" aria-hidden="true" />
 
         <Link
           href={`/solutions#${item.id}`}

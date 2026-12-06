@@ -28,6 +28,7 @@ export function FeaturedCtaSection() {
                 "radial-gradient(ellipse at 92% 78%, rgba(184, 201, 106, 0.28), transparent 46%), radial-gradient(ellipse at 38% 18%, rgba(146, 154, 232, 0.22), transparent 44%)",
             }}
           />
+          <div className="film-grain-overlay absolute inset-0" aria-hidden="true" />
 
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 items-stretch">
             {/* LEFT: Architectural Photograph (34% -> 4/12) */}
