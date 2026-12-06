@@ -12,6 +12,14 @@ export const metadata: Metadata = {
     title: "Industries — Operational Blueprints by Sector | SimplixLabs",
     description:
       "See how SimplixLabs adapts AI automation and system integration for Real Estate, Coworking, Retail, Finance & Administration, and Professional Services.",
+    images: [
+      {
+        url: "/images/architecture-cta.jpg",
+        width: 1200,
+        height: 630,
+        alt: "SimplixLabs — Industry Operational Blueprints",
+      },
+    ],
   },
   twitter: {
     title: "Industries — Operational Blueprints by Sector | SimplixLabs",

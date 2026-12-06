@@ -130,12 +130,12 @@ export default function SolutionsPage() {
               SOLUTIONS
             </p>
             <h1 className="mt-3 max-w-[820px] font-display text-[clamp(34px,4.2vw,56px)] font-extrabold leading-[1.06] tracking-[-0.035em] text-[#0B0E26]">
-              Problem-first architectures built for real operations.
+              AI Automation &amp; Enterprise System Integration Solutions.
             </h1>
-            <p className="mt-4 max-w-[600px] text-[16px] leading-[1.6] text-[#0B0E26]/75">
+            <p className="mt-4 max-w-[640px] text-[16px] leading-[1.6] text-[#0B0E26]/75">
               Select a solution below to inspect the business problem, our
-              architectural approach, technical implementation, and operational
-              value.
+              deterministic + AI architectural approach, security guardrails,
+              and measurable operational value.
             </p>
           </EditorialReveal>
         </section>

@@ -12,6 +12,14 @@ export const metadata: Metadata = {
     title: "What We Do — Transformation, AI & Engineering | SimplixLabs",
     description:
       "Explore SimplixLabs' Business Transformation, AI Automation, and Digital Engineering services—built to connect your existing stack without disruption.",
+    images: [
+      {
+        url: "/images/architecture-cta.jpg",
+        width: 1200,
+        height: 630,
+        alt: "SimplixLabs — Business Transformation, AI Automation & Digital Engineering",
+      },
+    ],
   },
   twitter: {
     title: "What We Do — Transformation, AI & Engineering | SimplixLabs",
@@ -165,14 +173,13 @@ export default function WhatWeDoPage() {
                   WHAT WE DO
                 </p>
                 <h1 className="mt-3 font-display text-[clamp(34px,4.2vw,58px)] font-extrabold leading-[1.06] tracking-[-0.035em] text-[#0B0E26]">
-                  Three disciplines.
-                  <br />
-                  One unified operating layer.
+                  Business Transformation, AI Automation &amp; Digital Engineering.
                 </h1>
-                <p className="mt-5 max-w-[560px] text-[16px] leading-[1.6] text-[#0B0E26]/75">
+                <p className="mt-5 max-w-[580px] text-[16px] leading-[1.6] text-[#0B0E26]/75">
                   Most organizations don&apos;t need another isolated SaaS tool.
-                  They need their existing ERP, CRM, finance, and messaging
-                  platforms engineered into a single intelligent workflow.
+                  We engineer your existing ERP, CRM, finance, and messaging
+                  platforms into one auditable, automated workflow—backed by
+                  idempotent retries, role-based access, and measurable SLAs.
                 </p>
                 <div className="mt-7 flex flex-wrap gap-3">
                   <Link

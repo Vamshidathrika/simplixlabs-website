@@ -230,6 +230,60 @@ export default function ContactPage() {
               )}
             </EditorialReveal>
           </div>
+
+          {/* What Happens Next & Discovery FAQs (AEO + Trust Depth) */}
+          <EditorialReveal delay={0.12} className="mt-14 border-t border-[#E5E5DE] pt-12">
+            <p className="font-mono-label text-[11px] font-semibold uppercase tracking-[0.14em] text-[#465CE8]">
+              WHAT HAPPENS NEXT
+            </p>
+            <h2 className="mt-2.5 font-display text-[clamp(24px,2.8vw,34px)] font-extrabold tracking-[-0.025em] text-[#0B0E26]">
+              From discovery call to production intelligence layer.
+            </h2>
+
+            <div className="mt-7 grid grid-cols-1 gap-5 md:grid-cols-3">
+              <div className="rounded-[18px] border border-[#E5E5DE] bg-white p-6 shadow-editorial">
+                <span className="font-mono-label text-[11px] font-semibold text-[#465CE8]">
+                  STEP 01 · WITHIN 1 BUSINESS DAY
+                </span>
+                <h3 className="mt-2.5 font-display text-[17px] font-bold text-[#0B0E26]">
+                  Stack &amp; Bottleneck Review
+                </h3>
+                <p className="mt-2 text-[14px] leading-[1.6] text-[#0B0E26]/75">
+                  An integration architect reviews your selected tools and
+                  workflow notes, then prepares targeted questions before our
+                  30-minute technical call.
+                </p>
+              </div>
+
+              <div className="rounded-[18px] border border-[#DFE3FC] bg-[#E8EAFB]/60 p-6 shadow-editorial">
+                <span className="font-mono-label text-[11px] font-semibold text-[#465CE8]">
+                  STEP 02 · WEEK 1
+                </span>
+                <h3 className="mt-2.5 font-display text-[17px] font-bold text-[#0B0E26]">
+                  Architecture &amp; ROI Scope
+                </h3>
+                <p className="mt-2 text-[14px] leading-[1.6] text-[#0B0E26]/75">
+                  You receive a clear data-flow blueprint, security and
+                  human-in-the-loop guardrails, and fixed milestones with zero
+                  rip-and-replace disruption.
+                </p>
+              </div>
+
+              <div className="rounded-[18px] border border-[#E2E6C5] bg-[#F0F2DC]/75 p-6 shadow-editorial">
+                <span className="font-mono-label text-[11px] font-semibold text-[#5C6E1B]">
+                  STEP 03 · 2–6 WEEKS
+                </span>
+                <h3 className="mt-2.5 font-display text-[17px] font-bold text-[#0B0E26]">
+                  Phased Production Rollout
+                </h3>
+                <p className="mt-2 text-[14px] leading-[1.6] text-[#0B0E26]/75">
+                  We ship idempotent APIs, AI extraction or triage agents, and
+                  monitoring telemetry directly into your live environment with
+                  full audit logs.
+                </p>
+              </div>
+            </div>
+          </EditorialReveal>
         </div>
       </main>
 

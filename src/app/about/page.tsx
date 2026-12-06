@@ -12,6 +12,14 @@ export const metadata: Metadata = {
     title: "About — Systems Engineering & AI Studio | SimplixLabs",
     description:
       "Learn how SimplixLabs bridges the gap between enterprise software and daily operations with deterministic APIs and domain-tuned AI.",
+    images: [
+      {
+        url: "/images/architecture-cta.jpg",
+        width: 1200,
+        height: 630,
+        alt: "About SimplixLabs — Systems Engineering & AI Studio",
+      },
+    ],
   },
   twitter: {
     title: "About — Systems Engineering & AI Studio | SimplixLabs",
@@ -67,13 +75,13 @@ export default function AboutPage() {
               ABOUT SIMPLIXLABS
             </p>
             <h1 className="mt-3 max-w-[880px] font-display text-[clamp(34px,4.4vw,60px)] font-extrabold leading-[1.05] tracking-[-0.035em] text-[#0B0E26]">
-              Make everything work better together.
+              Enterprise AI automation and systems engineering.
             </h1>
-            <p className="mt-5 max-w-[660px] text-[16.5px] leading-[1.65] text-[#0B0E26]/78">
-              SimplixLabs is a business transformation, AI automation, and
-              digital engineering studio. We exist to bridge the gap between
-              powerful enterprise software and the messy, real-world operations
-              that run your business every day.
+            <p className="mt-5 max-w-[700px] text-[16.5px] leading-[1.65] text-[#0B0E26]/78">
+              SimplixLabs connects SAP, Salesforce, Zoho, Stripe, Microsoft 365,
+              WhatsApp, and Slack into a unified operating layer—eliminating
+              manual data entry with deterministic APIs, idempotent webhooks,
+              and human-in-the-loop AI agents.
             </p>
           </EditorialReveal>
         </section>
@@ -86,9 +94,10 @@ export default function AboutPage() {
                 <Image
                   src="/images/architecture-cta.jpg"
                   alt="SimplixLabs modern architectural engineering perspective"
-                  fill
+                  width={1200}
+                  height={900}
                   sizes="(max-width: 1024px) 100vw, 42vw"
-                  className="object-cover"
+                  className="absolute inset-0 h-full w-full object-cover"
                 />
               </div>
 
@@ -110,7 +119,9 @@ export default function AboutPage() {
                   Instead of selling another standalone dashboard, we engineer
                   the intelligence layer that connects those systems together,
                   automates the repetitive middle, and turns operational data
-                  into real-time clarity.
+                  into real-time clarity—delivering up to 42% productivity
+                  uplift, 31% lower processing cost, and 99.2% document
+                  validation accuracy with full audit logs.
                 </p>
 
                 <div className="mt-7">

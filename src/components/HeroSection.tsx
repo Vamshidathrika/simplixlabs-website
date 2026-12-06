@@ -28,14 +28,15 @@ export function HeroSection() {
           <Image
             src="/images/hero-bg-2x.avif"
             alt=""
-            fill
+            width={1920}
+            height={1080}
             priority
             unoptimized
             fetchPriority="high"
             loading="eager"
             decoding="sync"
             sizes="100vw"
-            className="object-cover object-[100%_60%] opacity-95"
+            className="absolute inset-0 h-full w-full object-cover object-[100%_60%] opacity-95"
           />
           <div
             className="absolute inset-0"
@@ -51,14 +52,15 @@ export function HeroSection() {
           <Image
             src="/images/hero-bg-mobile.jpg"
             alt=""
-            fill
+            width={900}
+            height={1200}
             priority
             unoptimized
             fetchPriority="high"
             loading="eager"
             decoding="sync"
             sizes="100vw"
-            className="object-cover object-bottom opacity-95"
+            className="absolute inset-0 h-full w-full object-cover object-bottom opacity-95"
           />
           <div
             className="absolute inset-0"
@@ -115,10 +117,11 @@ export function HeroSection() {
               </span>
             </h1>
 
-            <p className="mt-6 max-w-[520px] text-[15.5px] md:text-[17px] leading-[1.6] text-[#0B0E26]/78">
-              We connect the tools your business already uses, automate key
-              processes and build custom solutions that turn operational
-              complexity into measurable business value.
+            <p className="mt-6 max-w-[540px] text-[15.5px] md:text-[17px] leading-[1.6] text-[#0B0E26]/78">
+              SimplixLabs is a business transformation, AI automation, and
+              digital engineering studio for growing enterprises worldwide. We
+              connect your existing CRM, ERP, finance, and messaging tools to
+              automate workflows and deliver measurable ROI.
             </p>
 
             {/* CTAs */}

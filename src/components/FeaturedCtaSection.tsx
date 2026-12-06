@@ -36,9 +36,10 @@ export function FeaturedCtaSection() {
               <Image
                 src="/images/architecture-cta.jpg"
                 alt="Modern commercial architectural tower with clean geometric lines"
-                fill
+                width={1200}
+                height={900}
                 sizes="(max-width: 1024px) 100vw, 35vw"
-                className="object-cover object-center"
+                className="absolute inset-0 h-full w-full object-cover object-center"
               />
               {/* Controlled overlay blending image edge toward periwinkle & ivory */}
               <div

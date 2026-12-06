@@ -11,6 +11,14 @@ export const metadata: Metadata = {
     title: "Case Studies — Measurable Sector Outcomes | SimplixLabs",
     description:
       "Explore anonymized sector case studies showing how SimplixLabs eliminates manual handoffs, cuts operational cost, and accelerates turnaround.",
+    images: [
+      {
+        url: "/images/architecture-cta.jpg",
+        width: 1200,
+        height: 630,
+        alt: "SimplixLabs — Sector Case Studies",
+      },
+    ],
   },
   twitter: {
     title: "Case Studies — Measurable Sector Outcomes | SimplixLabs",

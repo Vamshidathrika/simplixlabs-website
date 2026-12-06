@@ -11,6 +11,14 @@ export const metadata: Metadata = {
     title: "Contact — Book a Technical Discovery Session | SimplixLabs",
     description:
       "Share your existing software stack and operational bottlenecks with SimplixLabs for a practical architecture perspective within one business day.",
+    images: [
+      {
+        url: "/images/architecture-cta.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Contact SimplixLabs — Technical Discovery Session",
+      },
+    ],
   },
   twitter: {
     title: "Contact — Book a Technical Discovery Session | SimplixLabs",
