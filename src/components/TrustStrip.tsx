@@ -23,8 +23,8 @@ export function TrustStrip() {
     >
       <div className="mx-auto flex max-w-[1320px] flex-col gap-3 px-5 py-4 md:flex-row md:items-center md:gap-8 md:px-8 lg:px-14">
         <p className="font-mono-label shrink-0 text-[10.5px] font-medium uppercase leading-[1.35] tracking-[0.12em] text-[#777D88]">
-          TRUSTED BY GROWING
-          <br className="hidden md:inline" /> BUSINESSES
+          SYSTEMS WE
+          <br className="hidden md:inline" /> EXCEL IN
         </p>
 
         {/* Smooth Marquee Track */}
